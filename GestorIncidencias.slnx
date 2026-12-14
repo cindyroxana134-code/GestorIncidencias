@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="GestorIncidencias.API/GestorIncidencias.API.csproj" />
+  <Project Path="GestorIncidencias.Aplicacion/GestorIncidencias.Aplicacion.csproj" />
+  <Project Path="GestorIncidencias.Dominio/GestorIncidencias.Dominio.csproj" />
+  <Project Path="GestorIncidencias.Infraestructura/GestorIncidencias.Infraestructura.csproj" />
+</Solution>
