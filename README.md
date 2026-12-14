@@ -1,4 +1,7 @@
- Gestor de Incidencias
+ Gestor de Incidencias lo<img width="720" height="1600" alt="87c89891-aada-49b4-bf5b-c96772db8e18" src="https://github.com/user-attachments/assets/9c5b98f4-222e-4a04-9727-8d16aed7e2a6" />
+<img width="720" height="1600" alt="bde97d9d-4cfa-4473-acef-05c51d4d9a92" src="https://github.com/user-attachments/assets/1696f4f2-e256-4a00-ac9b-7a5bfa84fbd2" />
+<img width="720" height="1600" alt="67ce07ea-6214-4719-9467-de9e5957844f" src="https://github.com/user-attachments/assets/e4d4086f-afb8-4912-a1a8-648c5a5535b6" />
+
 
 Aplicación móvil Android conectada a una API REST desarrollada en ASP.NET Core con C# y SQL Server.
 
